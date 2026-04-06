@@ -1,0 +1,22 @@
+# Datasets
+helmet_dataset/
+helmet_dataset_yolo/
+
+# Models
+*.pt
+*.onnx
+*.engine
+
+# Training outputs
+runs/
+
+# Python environment
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
